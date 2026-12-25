@@ -1,26 +1,29 @@
-![Orbit: You read it somewhere. Orbit knows where.](pictures/tile-1400x560.png)
+![Marginkeep: You read it somewhere. Marginkeep knows where.](pictures/tile-1400x560.png)
 
-# Orbit
+# Marginkeep
 
 Save web pages and passages, and find them again by any word in them. Free, no account, stored on your computer.
 
-**[Download Orbit 1.0.0](../../releases/latest/download/orbit-1.0.0.zip)** for Microsoft Edge, Google Chrome or Brave on a computer
+**[Download Marginkeep 1.0.1](../../releases/latest/download/marginkeep-1.0.1.zip)** for Microsoft Edge, Google Chrome or Brave on a computer
 
 ## Install
 
-1. Download the ZIP above and unzip it. You get a folder named `orbit`.
-2. Move the folder somewhere it can stay, such as Documents. Orbit stops working if you delete it.
+1. Download the ZIP above and unzip it. You get a folder named `marginkeep`.
+2. Move the folder somewhere it can stay, such as Documents. Marginkeep stops working if you delete it.
 3. Open `edge://extensions` in Edge, `chrome://extensions` in Chrome or `brave://extensions` in Brave.
 4. Turn on **Developer mode**.
-5. Click **Load unpacked** and choose the `orbit` folder.
-6. Click the puzzle piece next to the address bar, then the pin beside Orbit.
+5. Click **Load unpacked** and choose the `marginkeep` folder.
+6. Click the puzzle piece next to the address bar, then the pin beside Marginkeep.
 
 The browser may remind you that developer mode is on. That is normal for an extension that does not come from a store.
 
 ## Update
 
-Orbit does not update itself. Export your library in Settings first. Then download the new ZIP, replace the files in the
-same folder, and click the reload arrow on Orbit's card on the extensions page. **Do not click Remove: that deletes your library.**
+Marginkeep does not update itself. Export your library in Settings first. Then download the new ZIP, replace the files in the
+same folder, and click the reload arrow on Marginkeep's card on the extensions page. **Do not click Remove: that deletes your library.**
+
+**Coming from Orbit 1.0.0?** That was Marginkeep's first name. Update as described above and your library stays. The folder
+can keep its old name.
 
 ## What it does
 
@@ -30,7 +33,7 @@ same folder, and click the reload arrow on Orbit's card on the extensions page. 
 
 ## Good to know
 
-- Orbit saves text, not pictures or videos. From PDF files it keeps the link only.
+- Marginkeep saves text, not pictures or videos. From PDF files it keeps the link only.
 - It reads a page only when you click its button, use its shortcut or choose it in the right-click menu.
 - Your library does not sync. Export it to one file and import it on another computer.
 
