@@ -4,7 +4,9 @@
 
 Save web pages and passages, and find them again by any word in them. Free, no account, stored on your computer.
 
-**[Download Marginkeep 1.0.1](../../releases/latest/download/marginkeep-1.0.1.zip)** for Microsoft Edge, Google Chrome or Brave on a computer
+**[Download Marginkeep 1.0.2](../../releases/latest/download/marginkeep-1.0.2.zip)** for Microsoft Edge, Google Chrome or Brave on a computer
+
+![Saving a page, keeping a sentence, and finding a page again by one word](pictures/demo.gif)
 
 ## Install
 
@@ -13,7 +15,8 @@ Save web pages and passages, and find them again by any word in them. Free, no a
 3. Open `edge://extensions` in Edge, `chrome://extensions` in Chrome or `brave://extensions` in Brave.
 4. Turn on **Developer mode**.
 5. Click **Load unpacked** and choose the `marginkeep` folder.
-6. Click the puzzle piece next to the address bar, then the pin beside Marginkeep.
+6. Click the puzzle piece next to the address bar, then the pin beside Marginkeep. If there is no pin, click the three dots
+   there and choose **Pin to toolbar**.
 
 The browser may remind you that developer mode is on. That is normal for an extension that does not come from a store.
 
@@ -36,5 +39,6 @@ can keep its old name.
 - Marginkeep saves text, not pictures or videos. From PDF files it keeps the link only.
 - It reads a page only when you click its button, use its shortcut or choose it in the right-click menu.
 - Your library does not sync. Export it to one file and import it on another computer.
+- It is free to use. You can read the code in the download, but it is not open source.
 
 [Privacy policy](PRIVACY.md) · Something not working? Open an issue in the **Issues** tab. Issues are public.
