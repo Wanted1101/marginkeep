@@ -4,11 +4,13 @@
 
 Save web pages and passages, and find them again by any word in them. Free, no account, stored on your computer.
 
+**[Add to Firefox](https://addons.mozilla.org/addon/marginkeep/)**: one click, and it updates itself
+
 **[Download Marginkeep 1.0.2](../../releases/latest/download/marginkeep-1.0.2.zip)** for Microsoft Edge, Google Chrome or Brave on a computer
 
 ![Saving a page, keeping a sentence, and finding a page again by one word](pictures/demo.gif)
 
-## Install
+## Install in Edge, Chrome or Brave
 
 1. Download the ZIP above and unzip it. You get a folder named `marginkeep`.
 2. Move the folder somewhere it can stay, such as Documents. Marginkeep stops working if you delete it.
@@ -22,7 +24,7 @@ The browser may remind you that developer mode is on. That is normal for an exte
 
 ## Update
 
-Marginkeep does not update itself. Export your library in Settings first. Then download the new ZIP, replace the files in the
+Firefox updates Marginkeep by itself. The copy from this page does not. Export your library in Settings first. Then download the new ZIP, replace the files in the
 same folder, and click the reload arrow on Marginkeep's card on the extensions page. **Do not click Remove: that deletes your library.**
 
 **Coming from Orbit 1.0.0?** That was Marginkeep's first name. Update as described above and your library stays. The folder
